@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineSearch</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>CineSearch</h1>
+
+        <nav>
+            <a href="#" id="home-link">Home</a>
+        </nav>
+
+        <form id="home-search-form">
+
+            <input
+                type="text"
+                id="home-search"
+                placeholder="Search for a movie"
+            >
+
+            <button type="submit">
+                Search
+            </button>
+
+        </form>
+
+    </header>
+
+
+    <main class="container">
+
+        <section id="home">
+
+            <h2>Featured Movies</h2>
+
+            <div id="movies"></div>
+
+        </section>
+
+        <section id="search-page">
+
+            <form id="search-form">
+
+                <input
+                    type="text"
+                    class="search"
+                    id="search"
+                    placeholder="Search for a movie"
+                >
+
+                <button
+                    id="search-button"
+                    class="bnt bnt-search"
+                    type="submit">
+                    Search
+                </button>
+
+            </form>
+
+
+            <h2>Movie Information</h2>
+
+            <div id="info"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
